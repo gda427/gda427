@@ -3,6 +3,7 @@
 # Hallo
 Willkommen auf meinem Github-Profil
 
+[![gda427's GitHub stats](https://github-stats-extended.vercel.app/api?username=gda427)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 Here are some ideas to get you started:
